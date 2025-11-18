@@ -1,0 +1,32 @@
+name: restaurant_review_app
+description: Hệ thống Đánh giá Nhà hàng (Firebase Auth, Firestore, FCM, Supabase Storage)
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  firebase_messaging: ^15.1.3
+  flutter_local_notifications: ^17.0.0
+
+  # App
+  image_picker: ^1.1.2
+  intl: ^0.19.0
+
+  # Supabase
+  supabase_flutter: ^2.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
